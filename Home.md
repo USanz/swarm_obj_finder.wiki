@@ -7,7 +7,7 @@
      alt="Nodes communication scheme.">
 </a>
 
-This project consist of localizing an object using a robot communicated swarm using [ROS2 Foxy](https://docs.ros.org/en/foxy/index.html) and [Zenoh-flow](https://zenoh.io/blog/2023-02-10-zenoh-flow/).
+This project consist of localizing an object using a communicated robot swarm using [ROS2 Foxy](https://docs.ros.org/en/foxy/index.html) and [Zenoh-flow](https://zenoh.io/blog/2023-02-10-zenoh-flow/).
 
 All the nodes were tested using ROS2 Foxy Fitzroy distribution and two or more turtlebot3 waffle model in simulation using [Gazebo simulator](https://gazebosim.org/home).
 
