@@ -79,7 +79,7 @@ colcon build --symlink-install
 5. Run the Zenoh bridge in localhost and the Zenoh router:
 
     ```
-    zenohd -c <your-workspace-path>/src/swarm_obj_finder/config/zenoh-zf-plugin.json
+    zenohd -c <your-workspace-path>/src/swarm_obj_finder/config/zenoh-router-cfg.json
     ROS_LOCALHOST_ONLY=1 <zenoh-bridge-dds-installation-folder>/zenoh-bridge-dds
     ```
 
@@ -88,9 +88,9 @@ colcon build --symlink-install
 6. Launch the data-flow also in localhost:
 
     ```
-    ROS_LOCALHOST_ONLY=1 zfctl launch <your-workspace-path>/src/swarm_obj_finder/data_flow.yaml
+    ROS_LOCALHOST_ONLY=1 zf_uuid=$(zfctl launch <your-workspace-path>/src/swarm_obj_finder/data_flow.yaml)
     ```
 
-    > Note: to kill it use: ```zfctl destroy <uuid>```, where the ```<uuid>``` is the combination of numbers and letters displayed by this launch command.
+    > Note: to kill it use: ```zfctl destroy $uuid```, where the ```$uuid``` environment variable is the combination of numbers and letters displayed by the previous launch command.
 
 
